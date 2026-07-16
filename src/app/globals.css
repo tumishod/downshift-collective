@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  /* Electric blue accent + deep dark surfaces */
+  --color-brand-50: #e0f2fe;
+  --color-brand-100: #bae6fd;
+  --color-brand-200: #7dd3fc;
+  --color-brand-300: #38bdf8;
+  --color-brand-400: #0ea5e9;
+  --color-brand-500: #0284c7;
+  --color-brand-600: #0369a1;
+  --color-brand-700: #075985;
+  --color-brand-800: #0b4f7a;
+  --color-brand-900: #0e3b5d;
+
+  --color-surface-50: #eef1ff;
+  --color-surface-100: #d6dae7;
+  --color-surface-200: #aeb4c6;
+  --color-surface-300: #7a819d;
+  --color-surface-400: #b5bcd7;
+  --color-surface-500: #475072;
+  --color-surface-600: #2f3550;
+  --color-surface-700: #1f2440;
+  --color-surface-800: #0f1430;
+  --color-surface-900: #070a1a;
+  --color-surface-950: #040513;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-950 text-surface-100 antialiased;
+  }
+
+  ::selection {
+    @apply bg-brand-500/30 text-white;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-brand-400 via-brand-500 to-brand-300 bg-clip-text text-transparent;
+  }
+
+  .glass {
+    @apply border border-white/10 bg-white/5 backdrop-blur-xl;
+  }
+
+  .section-padding {
+    @apply px-4 py-20 sm:px-6 lg:px-8 lg:py-28;
+  }
+}
